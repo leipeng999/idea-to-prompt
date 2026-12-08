@@ -6,7 +6,7 @@
 2. 把解压出的整个 `idea-to-prompt` 文件夹，放进用户级技能目录：
    - Windows：`C:\Users\你的用户名\.workbuddy\skills\idea-to-prompt\`
    - macOS / Linux：`~/.workbuddy/skills/idea-to-prompt/`
-3. 确认目录里有 `SKILL.md`、`prompt.txt`、`references/prompt-with-notes.md`。
+3. 确认目录里有 `SKILL.md`、`prompt.txt`、`prompt-with-notes.md`。
 4. 新开一个对话，说「用从模糊想法到高质量提示词」或「当老师，先对齐」即可。
 
 ## 方式二：当普通提示词用（任何 AI）

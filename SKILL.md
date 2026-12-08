@@ -116,13 +116,13 @@ agent_created: true
 
 - 新对话开场读取 `prompt.txt` 全文发出，或在 WorkBuddy 内说「用从模糊想法到高质量提示词」/「当老师，先对齐」。
 - 技术标识 `idea-to-prompt` 仅作注册标识；调用与交付一律用中文名。
-- 需要逐块理解时读 `references/prompt-with-notes.md`（完整提示词 + 每块作用说明）。
+- 需要逐块理解时读 `prompt-with-notes.md`（完整提示词 + 每块作用说明）。
 - 跨会话无需重讲背景。迭代时只改指定部分，其余原样保留。
 
 ## 资源文件
 
 - `prompt.txt` — 纯提示词全文，可直接复制给 WorkBuddy 作新对话第一条。
-- `references/prompt-with-notes.md` — 完整提示词 + 每块作用说明 + 定稿说明。
+- `prompt-with-notes.md` — 完整提示词 + 每块作用说明 + 定稿说明。
 - `README.md` — 中文说明（用途、安装、用法、信号词）。
 - `INSTALL.md` — 安装与生效自检。
 - `LICENSE` — MIT 许可。
